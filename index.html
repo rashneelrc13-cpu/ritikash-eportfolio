@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ritikash Chand</title>
+  <meta name="description" content="Ritikash Chand works across digital media, communications and interactive data projects in Fiji and the Pacific.">
+  <meta name="theme-color" content="#0e1a2b">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1a2b'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='34' fill='%23f4efe6'%3ER%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#work">Skip to work</a>
+
+  <header class="site-header" id="top-bar">
+    <div class="wrap header-inner">
+      <a class="brand" href="#home" data-nav>Ritikash Chand</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-toggle__label">Menu</span>
+        <span class="menu-toggle__bars" aria-hidden="true"><span></span><span></span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="#work" data-nav>Work</a>
+        <a href="#about" data-nav>About</a>
+        <a href="#contact" data-nav>Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero__backdrop" aria-hidden="true">
+        <div class="hero__glow"></div>
+        <div class="hero__horizon"></div>
+        <div class="hero__grain"></div>
+      </div>
+      <div class="wrap hero__inner">
+        <p class="eyebrow reveal" data-site="location"></p>
+        <h1 class="hero__title reveal" id="hero-title">Ritikash Chand.</h1>
+        <p class="hero__intro reveal" data-site="intro"></p>
+        <a class="hero__next reveal" href="#work" data-nav>
+          <span>Selected work</span>
+          <span class="hero__next-line" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section class="work section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">01</p>
+          <h2 class="section-title" id="work-title">Selected Work</h2>
+        </div>
+
+        <div class="filters reveal" role="group" aria-label="Filter projects by category" id="filters"></div>
+        <p class="filter-status" id="filter-status" aria-live="polite"></p>
+
+        <ul class="grid" id="project-grid"></ul>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="wrap about__inner">
+        <div class="section-head reveal">
+          <p class="eyebrow">02</p>
+          <h2 class="section-title" id="about-title">About</h2>
+        </div>
+        <div class="about__text" id="about-text"></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">03</p>
+          <h2 class="section-title" id="contact-title">Contact</h2>
+        </div>
+        <p class="contact__note reveal" data-site="contact-note"></p>
+        <dl class="contact__list reveal">
+          <div class="contact__row">
+            <dt>Name</dt>
+            <dd data-site="name"></dd>
+          </div>
+          <div class="contact__row">
+            <dt>Email</dt>
+            <dd><a class="contact__link" id="contact-email" href="#"></a></dd>
+          </div>
+          <div class="contact__row">
+            <dt>Phone</dt>
+            <dd><a class="contact__link" id="contact-phone" href="#"></a></dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>&copy; <span id="year"></span> Ritikash Chand</p>
+      <a href="#home" data-nav>Back to top</a>
+    </div>
+  </footer>
+
+  <!-- Project view (filled in by app.js) -->
+  <div class="modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal__scrim" data-close></div>
+    <article class="modal__panel" tabindex="-1">
+      <button class="modal__close" type="button" data-close aria-label="Close project">
+        <span aria-hidden="true"></span>
+      </button>
+      <div class="modal__content" id="modal-content"></div>
+    </article>
+  </div>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
